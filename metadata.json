@@ -1,0 +1,6 @@
+{
+  "name": "NexFLY Medical Tourism",
+  "description": "Comprehensive medical tourism platform by NexFLY Immigration Consultancy featuring multi-currency pricing, multilingual support, treatment cost comparison, patient ecosystem tracking, visa & stay support, and patient/admin portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
